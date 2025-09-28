@@ -1,0 +1,21 @@
+.carousel-caption{position: absolute;
+bottom: 250px;
+z-index: 1;
+}
+.carousel-caption h5{font-size: 60px;
+text-transform: uppercase;}
+.carousel-caption p {margin: auto;
+    font-size: 20px;
+width: 60%;}
+.carousel-inner::before {content: "";
+    height: 100%;
+    width: 100%;
+    background:  rgba(0,0,0,0.7);
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+.section3{margin-top: 95px;}
+.page3text{margin-top: 50px;}
+.page3text h2{width: 70%;}
+.container{margin-top: 50px;}
